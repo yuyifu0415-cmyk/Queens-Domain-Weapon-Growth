@@ -1,0 +1,126 @@
+Queen's Domain Growth 1.89S  /  Credits
+Thank you to the Queen's Domain developers and to every mod author below.
+These are the mods I kept coming back to as a player. I built the weapon
+progression, unlock rules, guides and compatibility changes around them.
+Controls and balance can differ here. Please send integration bugs to me.
+This is my first project of this kind. Thank you for your patience.
+
+Free, noncommercial, for learning and reference. Please delete within 24 hours.
+Authors can contact me to request removal or report rights concerns.
+This project is maintained independently. Credits do not imply endorsement.
+
+Runtime
+RE-UE4SS team  /  UE4SS 4.0.0 (MIT)
+https://github.com/UE4SS-RE/RE-UE4SS
+See Data/Binaries/Win64/ue4ss/LICENSE.
+
+Community projects
+
+01  Hatchling's Weapon Wheel  /  Hatchling (uploaded by zombienerfguy)
+    HatchlingsWeaponWheel
+    https://www.nexusmods.com/queensdomain/mods/54
+
+02  Better Memento Mirror  /  Hatchling (uploaded by zombienerfguy)
+    HatchlingsBetterMementoMirror
+    https://www.nexusmods.com/queensdomain/mods/61
+
+03  Weapon Level Indicator  /  TheCactusPie
+    WeaponLevelIndicator
+    https://www.nexusmods.com/queensdomain/mods/157
+
+04  Item Wheel  /  TheCactusPie
+    ItemWheel
+    https://www.nexusmods.com/queensdomain/mods/160
+
+05  Evolved Third Attack  /  JohnDongSilvers
+    EvolvedThirdAttack
+    https://www.nexusmods.com/queensdomain/mods/60
+
+06  Customizable Multipliers  /  JohnDongSilvers
+    CustomizableMultipliers
+    https://www.nexusmods.com/queensdomain/mods/16
+
+07  Independent LR Hands  /  Potatoman7676
+    QueensDomainIndependentLRHands
+    https://www.nexusmods.com/queensdomain/mods/77
+
+08  Estus Flask  /  Potatoman7676
+    QueensDomainEstusFlask
+    https://www.nexusmods.com/queensdomain/mods/78
+
+09  Directional Wind Dash  /  Potatoman7676
+    QueensDomainWindDashDirection
+    https://www.nexusmods.com/queensdomain/mods/79
+
+10  Crystal-to-Crystal Teleport  /  Potatoman7676
+    QueensDomainCrystalTravel
+    https://www.nexusmods.com/queensdomain/mods/81
+
+11  Double Jump  /  HellKnightx2
+    QDDoubleJump
+    https://www.nexusmods.com/queensdomain/mods/111
+
+12  Autoloot  /  HellKnightx2
+    QDAutoloot
+    https://www.nexusmods.com/queensdomain/mods/112
+
+13  Accessory Freedom  /  wyckedawesome
+    IncreaseAccessories
+    https://www.nexusmods.com/queensdomain/mods/131
+
+14  Increase Lantern Brightness  /  wyckedawesome
+    IncreaseLanternRadius
+    https://www.nexusmods.com/queensdomain/mods/132
+
+15  BadBad's Mod  /  BadBadDev
+    BadBadMod
+    https://www.nexusmods.com/queensdomain/mods/98
+
+16  Damage Numbers  /  TheWackyKnight
+    QueensDomainDamageNumbers
+    https://www.nexusmods.com/queensdomain/mods/28
+
+17  Cursor Stamina Bar  /  absurdmane
+    CursorStaminaBar
+    https://www.nexusmods.com/queensdomain/mods/126
+
+18  Shimmer For Items  /  crpytt
+    QDShimmer
+    https://www.nexusmods.com/queensdomain/mods/2
+
+19  Collectible Counter  /  makigami
+    CollectibleCounter
+    https://www.nexusmods.com/queensdomain/mods/137
+
+20  Autosave and Keep Progress when quit or die  /  tsphi9999
+    KeepProgress
+    https://www.nexusmods.com/queensdomain/mods/144
+
+21  Better Shop  /  Tisrok (uploaded by Tisrok55)
+    QDBetterShop
+    https://www.nexusmods.com/queensdomain/mods/106
+
+22  Queen's Domain Graphics  /  TheExodu5
+    QDGraphics
+    https://www.nexusmods.com/queensdomain/mods/13
+
+23  Bright Latern (and Fog Distance)  /  WhitePetal06
+    QD_FogDistance_10.pak
+    https://www.nexusmods.com/queensdomain/mods/75
+
+24  Auto Switch Throwables  /  Adziettar
+    AutoSwitchThrowables
+    https://www.nexusmods.com/queensdomain/mods/38
+
+25  Hold to Throw  /  Adziettar
+    HoldToThrow
+    https://www.nexusmods.com/queensdomain/mods/47
+
+26  More Throwable Slots with Hotkeys  /  flameshadow22
+    QueensDomainThrowableSlots
+    https://www.nexusmods.com/queensdomain/mods/74
+
+Inspiration
+Xiphons  /  More Accessory Slots, cited by Accessory Freedom.
+The standalone slot package is not included.
+https://www.nexusmods.com/queensdomain/mods/37
